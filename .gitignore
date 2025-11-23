@@ -39,3 +39,18 @@
 
 # debug information files
 *.dwo
+
+# Секретные файлы
+secrets.h
+*.env
+
+# Arduino IDE
+*.elf
+*.bin
+*.hex
+*.eep
+*.cache
+*.preproc
+
+# Логи
+*.log
